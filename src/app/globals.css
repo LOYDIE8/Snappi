@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  --background: #021124;
+  --foreground: #f0f4f8; 
+  
+  --card: rgba(8, 33, 66, 0.95);
+  --card-foreground: #f0f4f8;
+  
+  --popover: rgba(8, 33, 66, 0.95);
+  --popover-foreground: #f0f4f8;
+  
+  --primary: #fcd116; /* Flag Sun Gold */
+  --primary-foreground: #021124;
+  
+  --secondary: #12345e;
+  --secondary-foreground: #f0f4f8;
+  
+  --muted: rgba(11, 42, 84, 0.98); /* Slightly lighter for hover */
+  --muted-foreground: #94a3b8;
+  
+  --accent: #ce1126; /* Flag Red */
+  --accent-foreground: #ffffff;
+  
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --border: #1e3a8a;
+  --input: rgba(8, 33, 66, 0.95);
+  --ring: #fcd116;
+  
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-buenard: var(--font-buenard);
+  --font-playfair: var(--font-playfair);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-buenard), serif;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: 
+    linear-gradient(to bottom, rgba(2, 17, 36, 0.6), rgba(2, 17, 36, 0.6)),
+    url('/images/app-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.7;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Backgrounds */
+.bg-elegant-camo {
+  background-color: #2b3035;
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.85)),
+    url('/images/grey-camo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bg-ph-flag {
+  background-color: #0f172a;
+  background-image: 
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.4), rgba(82, 115, 193, 0.95)),
+    url('/images/app-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bg-login-hero {
+  background-color: #0f172a;
+  background-image: 
+    linear-gradient(to bottom, rgba(2, 17, 36, 0.5), rgba(2, 17, 36, 0.9)),
+    url('/images/grey-camo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground); 
+}

@@ -1,0 +1,35 @@
+-- Fix the 'aud' field which is required by GoTrue for authentication to work
+UPDATE auth.users 
+SET aud = 'authenticated'
+WHERE email IN (
+  'jessalynancajas8@gmail.com',
+  'cyralynrosacena@gmail.com',
+  'angelcaculba346@gmail.com',
+  'morenoyasmin178@gmail.com',
+  'denesserodrigo0@gmail.com',
+  'dacayanajanailustrisimo@gmail.com',
+  'jheliandoble@gmail.com',
+  'victorianodinmark824@gmail.com',
+  'jamesmarkrebaca@gmail.com',
+  'caneteclarkdaniel@gmail.com',
+  'arranchadocarljoshua268@gmail.com',
+  'nullamelvincanete@gmail.com',
+  'rollanjames94@gmail.com',
+  'nachemantos5@gmail.com',
+  'rosacenajebie@gmail.com',
+  'rosalesjacklorenz98@gmail.com',
+  'jonathancapisnon@gmail.com',
+  'edgarondangan434@gmail.com',
+  'marjohngarrido64@gmail.com',
+  'kurtrejay@gmail.com',
+  'capecenio3@gmail.com',
+  'rheyjayrivera9@gmail.com',
+  'arrabisshaira13@gmail.com',
+  'khateashleyseguvia14@gmail.com',
+  'marklaurenceamolo2004@gmail.com',
+  'aninonjerilee06@gmail.com',
+  'tambagodaisymae45@gmail.com',
+  'roniel.salvado1@gmail.com',
+  'kira2shaoie@gmail.com',
+  'dirkjahninesanchez@gmail.com'
+);
